@@ -92,4 +92,7 @@ The emoji format is as follows - **TEXT : EMOJI**
 
 **EMOJI REQUIREMENTS**:
    * UTF-8
-   * (ADD SUPPORTED MC LANGUAGE HERE)
+
+**COMPATIBLE FONTS**
+   * Dingbats - http://www.fileformat.info/info/unicode/font/dingbats_/list.htm
+   * More soon!
